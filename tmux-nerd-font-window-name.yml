@@ -1,0 +1,24 @@
+
+# Nerd font window name plugin
+# https://github.com/joshmedeski/tmux-nerd-font-window-name
+
+config:
+  fallback-icon: "󰈙"        # generic file
+  multi-pane-icon: "󱂬"     # multiple panes
+  show-name: false
+
+icons:
+  btop: "󰄪"               # system / metrics
+  bun: "󰳯"                # runtime / package
+  docker: ""             # docker official
+  fish: "󰈺"               # shell
+  fx: "󰈙"                 # file / json
+  nvim: ""               # neovim
+  ollama: "󰚩"             # AI / model
+  opencode: "󰘦"           # code / editor
+  overmind: "󰊠"           # process / supervisor
+  sesh: "󱂬"               # session / workspace
+  stripe-mock: "󰆕"        # payments
+  stripe: "󰆕"             # payments
+  yazi: "󰉖"               # file manager
+
