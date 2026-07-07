@@ -29,6 +29,8 @@ The configuration uses TPM (Tmux Plugin Manager) for plugin management:
 - **Window navigation**: 
   - `M-H` (Alt+H) / `C-p` (prefix + Ctrl+p): previous window
   - `M-L` (Alt+L) / `C-n` (prefix + Ctrl+n): next window
+- **Session navigation**:
+  - `prefix + o`: toggle between last/previous session
 - **Clear history**: `C-k` (Ctrl+k) clears tmux buffer history
 - **Vi mode**: Enabled with custom copy-mode bindings
   - `prefix + v`: enter copy mode
